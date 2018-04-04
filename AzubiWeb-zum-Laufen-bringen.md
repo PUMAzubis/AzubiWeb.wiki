@@ -1,4 +1,3 @@
-## Einleitung
 Wie bringt man das Programm zum Laufen?
 
 1. Projekt aus Git clonen.
