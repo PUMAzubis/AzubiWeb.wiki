@@ -1,5 +1,3 @@
-# Willkommen bei AzubiWeb
-
 ## Einleitung
 Wie bringt man das Programm zum Laufen?
 
