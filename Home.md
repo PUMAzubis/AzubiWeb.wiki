@@ -1,1 +1,1 @@
-Welcome to the AzubiWeb wiki!
+# Willkommen bei AzubiWeb!
