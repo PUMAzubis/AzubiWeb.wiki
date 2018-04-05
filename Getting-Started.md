@@ -1,7 +1,7 @@
 Wie bringt man das Programm zum Laufen?
 
 1. Projekt aus Git clonen.
-2. (wenn nötig) Projekt als Java und Maven Projekt convertiern
+2. (wenn nötig) Projekt als Java und Maven Projekt konvertieren
 3. Maven Dependency updaten, installieren
 (Bild kommt noch)
 4. HSQLDB Server starten
