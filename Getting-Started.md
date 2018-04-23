@@ -1,3 +1,9 @@
+## Was muss man alles beachten.
+
+* Das Projekt läuft nur mit **Java in der Version 8**.
+* Eine Datenbank wird benötigt, hier **HSQLDB**.
+* Bei Verwendung einer anderen Datenbank muss die URL und die Anmeldedaten in der `application.properties` angepasst werden.
+
 ## Wie bringt man das Programm zum Laufen?
 
 1. Projekt aus Git clonen.
